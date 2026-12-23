@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouri Privacy Policy</title>
+<meta name="description" content="How the Nouri app handles your data: it stays on your iPhone.">
+<!-- Self-contained on purpose: no web fonts, scripts, analytics or images
+     from anywhere else, so reading the privacy policy sends nothing to a
+     third party either. -->
+<style>
+  :root {
+    --ground: #F1ECE2;
+    --surface: #FFFFFF;
+    --text: #333333;
+    --muted: #6E6A63;
+    --border: #E0D9CB;
+    --primary: #0F7A52;
+    --primary-muted: #DCEBE3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #171A18;
+      --surface: #212522;
+      --text: #ECEAE5;
+      --muted: #A9A49B;
+      --border: #343A36;
+      --primary: #4FC594;
+      --primary-muted: #1E3A2E;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+  .brand { font-weight: 800; letter-spacing: -0.02em; color: var(--primary); text-decoration: none; }
+  h1 { font-size: 32px; line-height: 1.15; letter-spacing: -0.02em; margin: 24px 0 8px; }
+  h2 { font-size: 20px; line-height: 1.3; margin: 40px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  a { color: var(--primary); }
+  .updated { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+  .summary {
+    background: var(--primary-muted);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin: 24px 0;
+  }
+  .summary p:last-child { margin-bottom: 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin: 12px 0;
+  }
+  code {
+    font: 15px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--ground);
+    border-radius: 6px;
+    padding: 1px 5px;
+    overflow-wrap: anywhere;
+  }
+  footer { margin-top: 48px; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="support.html">Nouri</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated 23 December 2026</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> Nouri has no accounts, no servers and no analytics. Everything you log stays on your iPhone. The one thing that ever leaves it is the text of a search for a packaged product, which goes to Open Food Facts so it can find matches.</p>
+  </div>
+
+  <p>This policy covers the Nouri app for iPhone, published by Zigor Salazar (“we”). It explains what the app does with information about you, and what it doesn’t do.</p>
+
+  <h2>What stays on your iPhone</h2>
+  <p>Nouri stores everything in the app’s own storage on your device:</p>
+  <ul>
+    <li>the meals and foods you log, with their amounts, times, meal and whether each counts as plant or animal food;</li>
+    <li>activities you log and the glasses of water you count;</li>
+    <li>the answers you give when setting up: sex, age, height, weight, activity level, why you’re here, how you eat now, how you train, your plant goal and the units you prefer;</li>
+    <li>targets you type in yourself, your starting plant share once it is set, foods you create and packaged products you have logged;</li>
+    <li>small preferences, such as which number the Diary shows in the middle and whether reminders are on.</li>
+  </ul>
+  <p>The app never sends us any of it. There is no Nouri account, no Nouri server, and no copy of your diary anywhere but on your device.</p>
+
+  <h2>Backups</h2>
+  <p>Nouri’s data is included in your iPhone’s backups, so it comes back if you restore your phone or move to a new one. If you back up to iCloud, that copy is held by Apple under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>; if you back up to a computer, it stays on that computer. We can’t read either.</p>
+
+  <h2>Searching for packaged products</h2>
+  <p>Nouri’s built-in food list answers most searches on the phone itself. Only when it has no good match for what you typed does the app ask <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, a free, non-profit database of packaged food products. Typing a meal as a sentence works the same way: Open Food Facts is asked only about words the app couldn’t read.</p>
+  <p>Each of those searches sends Open Food Facts:</p>
+  <div class="card">
+    <ul>
+      <li>the words of the search, without any amount you typed (searching “200g granola bar” sends “granola bar”). The search box looks things up when you pause typing, so a search can go out before you have finished the words;</li>
+      <li>a fixed request for English results and the product fields the app needs;</li>
+      <li>an identifier naming the app: <code>Nouri/1.0 (plant-ratio food tracker)</code>.</li>
+    </ul>
+  </div>
+  <p>Like any website, Open Food Facts also sees the IP address the request comes from. It sends nothing about you, your diary, your body or your device: no name, no account, no advertising identifier. Open Food Facts keeps server logs, including IP addresses, for security and statistics, as described in <a href="https://world.openfoodfacts.org/privacy">its privacy policy</a>. We receive nothing from those logs.</p>
+  <p>If you never search for a branded product, Nouri never connects to anything.</p>
+
+  <h2>Reminders</h2>
+  <p>The daily reminder is a local notification: your iPhone schedules it and shows it on its own. No push service and no server is involved, and Nouri asks for permission to notify you only when you choose to turn reminders on. You can turn them off in Nouri’s Profile or in your iPhone’s Settings.</p>
+
+  <h2>If you’re testing a beta with TestFlight</h2>
+  <p>TestFlight is Apple’s app for trying versions that aren’t on the App Store yet. If you install Nouri through it, Apple shares some information with us that the App Store version doesn’t: your name and email address if we invited you by email, your device model and iOS version, how many times you opened the app, crash reports, and any feedback or screenshots you choose to send. A screenshot shows whatever is on your screen, which can include your diary. We use this only to run the test and fix problems. Nouri itself still sends us nothing, and Apple’s side is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+
+  <h2>What Nouri doesn’t do</h2>
+  <ul>
+    <li>No analytics, crash reporting or tracking of any kind built into the app.</li>
+    <li>No advertising, and no advertising identifier.</li>
+    <li>No selling or sharing of data.</li>
+    <li>No access to your contacts, photos, location, camera, microphone or Apple Health.</li>
+  </ul>
+  <p>If you have agreed to share analytics with app developers in your iPhone’s settings, Apple may send us anonymous, aggregated statistics such as crash counts. That is Apple’s service, under Apple’s privacy policy, and it can’t identify you.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Deleting Nouri from your iPhone deletes everything it stored. Copies in older backups go when those backups are deleted or replaced.</p>
+
+  <h2>Children</h2>
+  <p>Nouri isn’t directed at children under 13, and we don’t knowingly collect information from them.</p>
+
+  <h2>Your rights</h2>
+  <p>Unless you tested a beta or wrote to us, we hold no information about you, so there is nothing for us to show you, correct or delete; it is all on your device and in your control. If you did, email us to see or delete what we have. For anything Open Food Facts holds, see <a href="https://world.openfoodfacts.org/privacy">its privacy policy</a>.</p>
+
+  <h2>Changes</h2>
+  <p>If what the app does with data changes, we’ll update this page and the date at the top before the new version of the app is released.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:theatlasforlan@gmail.com">theatlasforlan@gmail.com</a>.</p>
+
+  <footer>
+    <p>Nouri gives general nutrition guidance, not medical advice. <a href="support.html">Help and support</a></p>
+  </footer>
+</main>
+</body>
+</html>
